@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="Mvf3xTmQXHmbMp0kqO8O">
+    <mxGraphModel dx="1481" dy="817" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-6" edge="1" parent="1" source="tOGPDgIpgzd8HLmD5cpM-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=10;" target="tOGPDgIpgzd8HLmD5cpM-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=50;fontSize=10;" value="Начало" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-2" parent="1" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.annotation_1;align=left;pointerEvents=1;fontSize=10;" value="&amp;nbsp;Метод: PressToContinue()" vertex="1">
+          <mxGeometry height="60" width="30" x="690" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-3" edge="1" parent="1" source="tOGPDgIpgzd8HLmD5cpM-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;dashed=1;fontSize=10;" target="tOGPDgIpgzd8HLmD5cpM-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-8" edge="1" parent="1" source="tOGPDgIpgzd8HLmD5cpM-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=10;" target="tOGPDgIpgzd8HLmD5cpM-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-5" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontSize=10;" value="Вывод:&lt;div&gt;&quot;Нажмите любую клавишу...&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-10" edge="1" parent="1" source="tOGPDgIpgzd8HLmD5cpM-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=10;" target="tOGPDgIpgzd8HLmD5cpM-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-7" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontSize=10;" value="Ввод: клавиша" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=50;fontSize=10;" value="Конец" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="310" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

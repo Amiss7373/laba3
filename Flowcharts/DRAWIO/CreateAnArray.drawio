@@ -1,0 +1,73 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="Mvf3xTmQXHmbMp0kqO8O">
+    <mxGraphModel dx="433" dy="519" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-98" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="60" width="190" x="520" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-99" edge="1" parent="tOGPDgIpgzd8HLmD5cpM-98" source="tOGPDgIpgzd8HLmD5cpM-100" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;dashed=1;" target="tOGPDgIpgzd8HLmD5cpM-101" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-100" parent="tOGPDgIpgzd8HLmD5cpM-98" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=50;fontSize=10;" value="Начало" vertex="1">
+          <mxGeometry height="60" width="120" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-101" parent="tOGPDgIpgzd8HLmD5cpM-98" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.annotation_1;align=left;pointerEvents=1;fontSize=10;" value="&amp;nbsp;Метод: CreateAnArray(int arrSize)" vertex="1">
+          <mxGeometry height="60" width="30" x="160" as="geometry" />
+        </mxCell>
+        <mxCell id="dB1xQeoMLjO1kW2y-KTa-5" edge="1" parent="1" source="dB1xQeoMLjO1kW2y-KTa-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dB1xQeoMLjO1kW2y-KTa-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dB1xQeoMLjO1kW2y-KTa-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=10;" value="Random randNum = new Random()&lt;div&gt;int[] arrayGnome = new int[arrSize]&lt;/div&gt;&lt;div&gt;int i = 0&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="490" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="dB1xQeoMLjO1kW2y-KTa-3" edge="1" parent="1" source="tOGPDgIpgzd8HLmD5cpM-100" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dB1xQeoMLjO1kW2y-KTa-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dB1xQeoMLjO1kW2y-KTa-7" edge="1" parent="1" source="dB1xQeoMLjO1kW2y-KTa-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dB1xQeoMLjO1kW2y-KTa-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dB1xQeoMLjO1kW2y-KTa-12" edge="1" parent="1" source="dB1xQeoMLjO1kW2y-KTa-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dB1xQeoMLjO1kW2y-KTa-11">
+          <mxGeometry relative="1" x="0.1111" as="geometry">
+            <Array as="points">
+              <mxPoint x="480" y="260" />
+              <mxPoint x="480" y="460" />
+              <mxPoint x="580" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dB1xQeoMLjO1kW2y-KTa-4" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontSize=10;" value="i &amp;lt; arrSize" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="dB1xQeoMLjO1kW2y-KTa-9" edge="1" parent="1" source="dB1xQeoMLjO1kW2y-KTa-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dB1xQeoMLjO1kW2y-KTa-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dB1xQeoMLjO1kW2y-KTa-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;" value="arrayGnome[i] = randNum.Next(100)" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="dB1xQeoMLjO1kW2y-KTa-10" edge="1" parent="1" source="dB1xQeoMLjO1kW2y-KTa-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dB1xQeoMLjO1kW2y-KTa-4">
+          <mxGeometry relative="1" x="0.2529" as="geometry">
+            <Array as="points">
+              <mxPoint x="580" y="450" />
+              <mxPoint x="680" y="450" />
+              <mxPoint x="680" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dB1xQeoMLjO1kW2y-KTa-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=10;" value="i++" vertex="1">
+          <mxGeometry height="30" width="120" x="520" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="dB1xQeoMLjO1kW2y-KTa-14" edge="1" parent="1" source="dB1xQeoMLjO1kW2y-KTa-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dB1xQeoMLjO1kW2y-KTa-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dB1xQeoMLjO1kW2y-KTa-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=10;" value="Вывод: arrayGnome" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="dB1xQeoMLjO1kW2y-KTa-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=10;arcSize=50;" value="Конец" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="570" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,79 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="IoRbua-XUeXzPLtTm3y_">
+    <mxGraphModel dx="446" dy="432" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="WejaP028GxHCdjVFYgUn-1" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="60" width="190" x="520" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="WejaP028GxHCdjVFYgUn-2" edge="1" parent="WejaP028GxHCdjVFYgUn-1" source="WejaP028GxHCdjVFYgUn-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;dashed=1;" target="WejaP028GxHCdjVFYgUn-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WejaP028GxHCdjVFYgUn-3" parent="WejaP028GxHCdjVFYgUn-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=50;fontSize=10;" value="Начало" vertex="1">
+          <mxGeometry height="60" width="120" as="geometry" />
+        </mxCell>
+        <mxCell id="WejaP028GxHCdjVFYgUn-4" parent="WejaP028GxHCdjVFYgUn-1" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.annotation_1;align=left;pointerEvents=1;fontSize=10;" value="&amp;nbsp;Метод: SortingTimeCompare(double gnomeTime, double pasteTime)" vertex="1">
+          <mxGeometry height="60" width="30" x="160" as="geometry" />
+        </mxCell>
+        <mxCell id="WejaP028GxHCdjVFYgUn-5" edge="1" parent="1" source="WejaP028GxHCdjVFYgUn-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WejaP028GxHCdjVFYgUn-8" value="Да">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WejaP028GxHCdjVFYgUn-6" edge="1" parent="1" source="WejaP028GxHCdjVFYgUn-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WejaP028GxHCdjVFYgUn-9" value="Нет">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WejaP028GxHCdjVFYgUn-7" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=10;" value="gnomeTime == pasteTime" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="WejaP028GxHCdjVFYgUn-25" edge="1" parent="1" source="WejaP028GxHCdjVFYgUn-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WejaP028GxHCdjVFYgUn-22">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="460" />
+              <mxPoint x="580" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WejaP028GxHCdjVFYgUn-8" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontSize=10;" value="Вывод:&lt;div&gt;&quot;Оба способа сортировки одинаково быстрые&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="420" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="WejaP028GxHCdjVFYgUn-9" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontSize=10;" value="Вывод:&lt;div&gt;&quot;Более быстрый способ сортировки: &quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="580" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="WejaP028GxHCdjVFYgUn-10" edge="1" parent="1" source="WejaP028GxHCdjVFYgUn-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WejaP028GxHCdjVFYgUn-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WejaP028GxHCdjVFYgUn-16" edge="1" parent="1" source="WejaP028GxHCdjVFYgUn-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WejaP028GxHCdjVFYgUn-19" value="Да">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="540" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WejaP028GxHCdjVFYgUn-17" edge="1" parent="1" source="WejaP028GxHCdjVFYgUn-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WejaP028GxHCdjVFYgUn-20" value="Нет">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WejaP028GxHCdjVFYgUn-18" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=10;" value="gnomeTime &amp;lt; pasteTime" vertex="1">
+          <mxGeometry height="60" width="120" x="600" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="WejaP028GxHCdjVFYgUn-23" edge="1" parent="1" source="WejaP028GxHCdjVFYgUn-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WejaP028GxHCdjVFYgUn-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WejaP028GxHCdjVFYgUn-19" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontSize=10;" value="Вывод:&lt;div&gt;&quot;Гномья сортировка&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="WejaP028GxHCdjVFYgUn-24" edge="1" parent="1" source="WejaP028GxHCdjVFYgUn-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WejaP028GxHCdjVFYgUn-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WejaP028GxHCdjVFYgUn-20" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontSize=10;" value="Вывод:&lt;div&gt;&quot;Сортировка вставками&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="680" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="WejaP028GxHCdjVFYgUn-21" edge="1" parent="1" source="WejaP028GxHCdjVFYgUn-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WejaP028GxHCdjVFYgUn-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WejaP028GxHCdjVFYgUn-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=10;arcSize=50;" value="Конец" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="480" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

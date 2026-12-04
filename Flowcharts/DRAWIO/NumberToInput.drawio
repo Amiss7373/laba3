@@ -1,0 +1,80 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="Mvf3xTmQXHmbMp0kqO8O">
+    <mxGraphModel dx="-4083" dy="2626" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-75" edge="1" parent="1" source="tOGPDgIpgzd8HLmD5cpM-76" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=10;" target="tOGPDgIpgzd8HLmD5cpM-80">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="6420.140883049555" y="-1519.9968802587537" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-76" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=10;arcSize=50;" value="Начало" vertex="1">
+          <mxGeometry height="60" width="120" x="6359.996374379034" y="-1599.9968802587537" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-77" edge="1" parent="1" source="tOGPDgIpgzd8HLmD5cpM-76" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=1;endArrow=none;endFill=0;fontSize=10;dashed=1;" target="tOGPDgIpgzd8HLmD5cpM-78">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="6525.996374379034" y="-1569.9968802587537" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-78" parent="1" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.annotation_1;align=left;pointerEvents=1;fontSize=10;" value="&amp;nbsp;Метод:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;NumberToInput(string stringForNum)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="6519.996374379034" y="-1599.9968802587537" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-79" edge="1" parent="1" source="tOGPDgIpgzd8HLmD5cpM-80" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=10;" target="tOGPDgIpgzd8HLmD5cpM-82">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-80" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontSize=10;" value="Ввод: stringForNum" vertex="1">
+          <mxGeometry height="60" width="120" x="6359.996374379034" y="-1509.9968802587537" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-81" edge="1" parent="1" source="tOGPDgIpgzd8HLmD5cpM-82" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=10;" target="tOGPDgIpgzd8HLmD5cpM-84">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-82" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontSize=10;" value="true" vertex="1">
+          <mxGeometry height="60" width="120" x="6359.996374379034" y="-1419.9968802587537" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-83" edge="1" parent="1" source="tOGPDgIpgzd8HLmD5cpM-84" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="6419.996374379034" y="-1239.9968802587537" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-84" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontSize=10;" value="Вывод:&lt;div&gt;stringForNum&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="6359.996374379034" y="-1329.9968802587537" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-85" edge="1" parent="1" source="tOGPDgIpgzd8HLmD5cpM-87" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="tOGPDgIpgzd8HLmD5cpM-89" value="Да">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="6299.996374379034" y="-1149.9968802587537" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-86" edge="1" parent="1" source="tOGPDgIpgzd8HLmD5cpM-87" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="tOGPDgIpgzd8HLmD5cpM-91" value="Нет">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-87" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=7;" value="double.TryParse (Console.ReadLine(), out inputNumber)" vertex="1">
+          <mxGeometry height="60" width="120" x="6359.996374379034" y="-1239.9968802587537" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-88" edge="1" parent="1" source="tOGPDgIpgzd8HLmD5cpM-89" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="tOGPDgIpgzd8HLmD5cpM-92" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="6339.996374085089" y="-1069.9968801117807" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-89" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontSize=10;" value="Вывод:&lt;div&gt;inputNumber&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="6279.996374379034" y="-1159.9968802587537" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-90" edge="1" parent="1" source="tOGPDgIpgzd8HLmD5cpM-91" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="tOGPDgIpgzd8HLmD5cpM-82">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="6499.996374379034" y="-1079.9968802587537" />
+              <mxPoint x="6599.996374379034" y="-1079.9968802587537" />
+              <mxPoint x="6599.996374379034" y="-1389.9968802587537" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-91" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontSize=10;" value="Вывод: &quot;Ошибка: введено не число! Повторите ввод.&quot;" vertex="1">
+          <mxGeometry height="60" width="120" x="6439.996374379034" y="-1159.9968802587537" as="geometry" />
+        </mxCell>
+        <mxCell id="tOGPDgIpgzd8HLmD5cpM-92" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=10;arcSize=50;" value="Конец" vertex="1">
+          <mxGeometry height="60" width="120" x="6279.996298085089" y="-1069.996842111781" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

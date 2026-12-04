@@ -1,0 +1,34 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="Bk0DKSPuioi8ePCAxA5K">
+    <mxGraphModel dx="324" dy="359" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="JAhcoDbXLnFX_xmrdZ3Z-1" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="60" width="190" x="480" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="JAhcoDbXLnFX_xmrdZ3Z-2" edge="1" parent="JAhcoDbXLnFX_xmrdZ3Z-1" source="JAhcoDbXLnFX_xmrdZ3Z-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;dashed=1;" target="JAhcoDbXLnFX_xmrdZ3Z-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JAhcoDbXLnFX_xmrdZ3Z-3" parent="JAhcoDbXLnFX_xmrdZ3Z-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=50;fontSize=10;" value="Начало" vertex="1">
+          <mxGeometry height="60" width="120" as="geometry" />
+        </mxCell>
+        <mxCell id="JAhcoDbXLnFX_xmrdZ3Z-4" parent="JAhcoDbXLnFX_xmrdZ3Z-1" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.annotation_1;align=left;pointerEvents=1;fontSize=10;" value="&amp;nbsp;Метод: AuthorInfo()" vertex="1">
+          <mxGeometry height="60" width="30" x="160" as="geometry" />
+        </mxCell>
+        <mxCell id="JAhcoDbXLnFX_xmrdZ3Z-11" edge="1" parent="1" source="JAhcoDbXLnFX_xmrdZ3Z-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JAhcoDbXLnFX_xmrdZ3Z-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JAhcoDbXLnFX_xmrdZ3Z-5" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontSize=10;" value="Вывод:&lt;div&gt;&quot;ОБ АВТОРЕ&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="480" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="JAhcoDbXLnFX_xmrdZ3Z-6" edge="1" parent="1" source="JAhcoDbXLnFX_xmrdZ3Z-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="JAhcoDbXLnFX_xmrdZ3Z-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JAhcoDbXLnFX_xmrdZ3Z-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=50;fontSize=10;container=0;" value="Конец" vertex="1">
+          <mxGeometry height="60" width="120" x="480" y="220" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
