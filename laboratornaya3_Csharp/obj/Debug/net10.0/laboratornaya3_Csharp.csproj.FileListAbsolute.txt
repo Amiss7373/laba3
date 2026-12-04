@@ -1,0 +1,15 @@
+C:\Users\Nik\Desktop\C#\laboratornaya3_Csharp\bin\Debug\net10.0\laboratornaya3_Csharp.exe
+C:\Users\Nik\Desktop\C#\laboratornaya3_Csharp\bin\Debug\net10.0\laboratornaya3_Csharp.deps.json
+C:\Users\Nik\Desktop\C#\laboratornaya3_Csharp\bin\Debug\net10.0\laboratornaya3_Csharp.runtimeconfig.json
+C:\Users\Nik\Desktop\C#\laboratornaya3_Csharp\bin\Debug\net10.0\laboratornaya3_Csharp.dll
+C:\Users\Nik\Desktop\C#\laboratornaya3_Csharp\bin\Debug\net10.0\laboratornaya3_Csharp.pdb
+C:\Users\Nik\Desktop\C#\laboratornaya3_Csharp\obj\Debug\net10.0\laboratornaya3_Csharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nik\Desktop\C#\laboratornaya3_Csharp\obj\Debug\net10.0\laboratornaya3_Csharp.AssemblyInfoInputs.cache
+C:\Users\Nik\Desktop\C#\laboratornaya3_Csharp\obj\Debug\net10.0\laboratornaya3_Csharp.AssemblyInfo.cs
+C:\Users\Nik\Desktop\C#\laboratornaya3_Csharp\obj\Debug\net10.0\laboratornaya3_Csharp.csproj.CoreCompileInputs.cache
+C:\Users\Nik\Desktop\C#\laboratornaya3_Csharp\obj\Debug\net10.0\laboratornaya3_Csharp.dll
+C:\Users\Nik\Desktop\C#\laboratornaya3_Csharp\obj\Debug\net10.0\refint\laboratornaya3_Csharp.dll
+C:\Users\Nik\Desktop\C#\laboratornaya3_Csharp\obj\Debug\net10.0\laboratornaya3_Csharp.pdb
+C:\Users\Nik\Desktop\C#\laboratornaya3_Csharp\obj\Debug\net10.0\laboratornaya3_Csharp.genruntimeconfig.cache
+C:\Users\Nik\Desktop\C#\laboratornaya3_Csharp\obj\Debug\net10.0\ref\laboratornaya3_Csharp.dll
+C:\Users\Nik\Desktop\C#\laboratornaya3_Csharp\obj\Debug\net10.0\laborato.1BC2F297.Up2Date
