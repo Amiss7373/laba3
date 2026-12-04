@@ -63,3 +63,6 @@ f = sin^2( log(5)(b)/sqrt(cos(2a)) )
 ### Команда выхода (метод `TryEscapeProgram`)
 
 Функция выводит сообщение подтверждения `"Вы действительно хотите выйти?"`, затем принимает клавишу `y` или `n`. При нажатии других клавиш метод просит повторить попытку.
+
+## Блок-схемы
+Каждый метод доступен в виде [блок-схемы](https://github.com/Amiss7373/laba3/tree/main/Flowcharts) в форматах [.drawio](https://github.com/Amiss7373/laba3/tree/main/Flowcharts/DRAWIO) и [.png](https://github.com/Amiss7373/laba3/tree/main/Flowcharts/PNG) 
